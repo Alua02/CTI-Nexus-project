@@ -1,6 +1,6 @@
 # Project 6 — AI-Assisted CTI Fusion & Analyst Dashboard
 ## Week 1 dataset and schema
-This curated teaching dataset contains two real campaigns and public-source evidence, plus explicitly synthetic test indicators. The files are local CSV and JSON snapshots, not live feeds. `schema.html` is an offline interactive schema and dataset explorer. `schema.json` documents proposed tables, PKs and FKs. No AI, API integration or SQLite ingestion has been completed.
+This curated teaching dataset contains two real campaigns and public-source evidence, plus explicitly synthetic test indicators. The files are local CSV and JSON snapshots, not live feeds. The legacy offline explorer HTML has been removed; the current UI is the Next.js dashboard in `ratatouille/`. `schema.json` documents proposed tables, PKs and FKs. No AI, API integration or SQLite ingestion has been completed.
 
 ## Reproducibility and provenance
 - Every evidence row references `sources.csv`; collection date is 2026-12-10. Blank or JSON null means unknown / not retrieved, not zero or false.
