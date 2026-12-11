@@ -1,0 +1,90 @@
+[
+  {
+    "record_id": "SE-01",
+    "campaign_id": "C0024",
+    "sector": "Government",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "record_id": "SE-02",
+    "campaign_id": "C0024",
+    "sector": "Consulting",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "record_id": "SE-03",
+    "campaign_id": "C0024",
+    "sector": "Technology",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "record_id": "SE-04",
+    "campaign_id": "C0024",
+    "sector": "Telecommunications",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "record_id": "SE-05",
+    "campaign_id": "C0058",
+    "sector": "Finance",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "record_id": "SE-06",
+    "campaign_id": "C0058",
+    "sector": "Education",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "record_id": "SE-07",
+    "campaign_id": "C0058",
+    "sector": "Energy",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "record_id": "SE-08",
+    "campaign_id": "C0058",
+    "sector": "Healthcare",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  }
+]

@@ -1,0 +1,3 @@
+campaign_id,name,first_seen,last_seen,description,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+C0024,SolarWinds Compromise,2019-08,2021-01,Software supply-chain compromise; publicly discovered in December 2020.,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+C0058,SharePoint ToolShell Exploitation,2025-07,2025-07,Exploitation of on-premises SharePoint; espionage and ransomware activity reported.,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."

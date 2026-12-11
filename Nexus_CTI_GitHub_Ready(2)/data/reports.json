@@ -1,0 +1,50 @@
+[
+  {
+    "report_id": "REP-01",
+    "campaign_id": "C0024",
+    "title": "SolarWinds campaign profile",
+    "summary": "Historical campaign affecting government and private-sector organisations.",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "report_id": "REP-02",
+    "campaign_id": "C0024",
+    "title": "CISA advisory announcement",
+    "summary": "Public warning following discovery of the SolarWinds compromise.",
+    "source_id": "SRC-04",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "report_id": "REP-03",
+    "campaign_id": "C0058",
+    "title": "SharePoint campaign profile",
+    "summary": "Campaign involving multiple actors and sectors.",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "report_id": "REP-04",
+    "campaign_id": "C0058",
+    "title": "Microsoft security analysis",
+    "summary": "Vendor report describes observed exploitation and ransomware activity.",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  }
+]

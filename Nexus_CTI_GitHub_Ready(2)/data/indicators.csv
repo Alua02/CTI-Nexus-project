@@ -1,0 +1,11 @@
+indicator_id,indicator_type,indicator_value,campaign_id,source_id,confidence,record_kind,status,collection_date,handling_label,confidence_note
+IOC-01,domain,cti-example.invalid,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-02,domain,training.example,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-03,ipv4,192.0.2.10,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-04,ipv4,198.51.100.20,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-05,ipv4,203.0.113.30,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-06,url,hxxps://training[.]example/sample,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-07,sha256,0000000000000000000000000000000000000000000000000000000000000000,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-08,sha256,1111111111111111111111111111111111111111111111111111111111111111,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-09,domain,duplicate-test.invalid,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.
+IOC-10,ipv4,192.0.2.99,,SRC-07,Not assessed,synthetic,test_only,2026-12-10,SYNTHETIC_TEST,Fixture only; no maliciousness asserted.

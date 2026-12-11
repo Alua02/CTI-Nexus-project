@@ -1,0 +1,46 @@
+[
+  {
+    "actor_id": "G0016",
+    "name": "APT29",
+    "description": "Actor attributed to the Russian SVR by US and UK governments.",
+    "source_id": "SRC-05",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "actor_id": "ACT-02",
+    "name": "Storm-2603",
+    "description": "Microsoft reports ransomware activity linked to SharePoint exploitation.",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "actor_id": "ACT-03",
+    "name": "Linen Typhoon",
+    "description": "Microsoft reports exploitation of internet-facing SharePoint.",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "actor_id": "ACT-04",
+    "name": "Violet Typhoon",
+    "description": "Microsoft reports exploitation of internet-facing SharePoint.",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  }
+]

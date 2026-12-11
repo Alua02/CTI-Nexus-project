@@ -1,0 +1,90 @@
+[
+  {
+    "technique_id": "T1195.002",
+    "name": "Compromise Software Supply Chain",
+    "tactic": "Initial Access",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "technique_id": "T1553.002",
+    "name": "Code Signing",
+    "tactic": "Defense Evasion",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "technique_id": "T1087",
+    "name": "Account Discovery",
+    "tactic": "Discovery",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "technique_id": "T1105",
+    "name": "Ingress Tool Transfer",
+    "tactic": "Command and Control",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "technique_id": "T1190",
+    "name": "Exploit Public-Facing Application",
+    "tactic": "Initial Access",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "technique_id": "T1505.003",
+    "name": "Web Shell",
+    "tactic": "Persistence",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "technique_id": "T1005",
+    "name": "Data from Local System",
+    "tactic": "Collection",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "technique_id": "T1041",
+    "name": "Exfiltration Over C2 Channel",
+    "tactic": "Exfiltration",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  }
+]

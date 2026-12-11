@@ -1,0 +1,50 @@
+[
+  {
+    "link_id": "CA-01",
+    "campaign_id": "C0024",
+    "actor_id": "G0016",
+    "relationship": "attributed_to",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "link_id": "CA-02",
+    "campaign_id": "C0058",
+    "actor_id": "ACT-02",
+    "relationship": "reported_activity",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "link_id": "CA-03",
+    "campaign_id": "C0058",
+    "actor_id": "ACT-03",
+    "relationship": "reported_activity",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "link_id": "CA-04",
+    "campaign_id": "C0058",
+    "actor_id": "ACT-04",
+    "relationship": "reported_activity",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  }
+]

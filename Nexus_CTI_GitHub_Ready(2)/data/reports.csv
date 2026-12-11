@@ -1,0 +1,5 @@
+report_id,campaign_id,title,summary,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+REP-01,C0024,SolarWinds campaign profile,Historical campaign affecting government and private-sector organisations.,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+REP-02,C0024,CISA advisory announcement,Public warning following discovery of the SolarWinds compromise.,SRC-04,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+REP-03,C0058,SharePoint campaign profile,Campaign involving multiple actors and sectors.,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+REP-04,C0058,Microsoft security analysis,Vendor report describes observed exploitation and ransomware activity.,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."

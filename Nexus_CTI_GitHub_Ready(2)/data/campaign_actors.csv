@@ -1,0 +1,5 @@
+link_id,campaign_id,actor_id,relationship,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+CA-01,C0024,G0016,attributed_to,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CA-02,C0058,ACT-02,reported_activity,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CA-03,C0058,ACT-03,reported_activity,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CA-04,C0058,ACT-04,reported_activity,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."

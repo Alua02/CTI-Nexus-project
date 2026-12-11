@@ -1,0 +1,9 @@
+link_id,campaign_id,technique_id,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+CT-01,C0024,T1195.002,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CT-02,C0024,T1553.002,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CT-03,C0024,T1087,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CT-04,C0024,T1105,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CT-05,C0058,T1190,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CT-06,C0058,T1505.003,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CT-07,C0058,T1005,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CT-08,C0058,T1041,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."

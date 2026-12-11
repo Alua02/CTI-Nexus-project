@@ -1,0 +1,9 @@
+record_id,campaign_id,sector,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+SE-01,C0024,Government,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+SE-02,C0024,Consulting,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+SE-03,C0024,Technology,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+SE-04,C0024,Telecommunications,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+SE-05,C0058,Finance,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+SE-06,C0058,Education,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+SE-07,C0058,Energy,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+SE-08,C0058,Healthcare,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."

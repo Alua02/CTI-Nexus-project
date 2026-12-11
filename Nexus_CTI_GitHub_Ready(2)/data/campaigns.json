@@ -1,0 +1,28 @@
+[
+  {
+    "campaign_id": "C0024",
+    "name": "SolarWinds Compromise",
+    "first_seen": "2019-08",
+    "last_seen": "2021-01",
+    "description": "Software supply-chain compromise; publicly discovered in December 2020.",
+    "source_id": "SRC-01",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "campaign_id": "C0058",
+    "name": "SharePoint ToolShell Exploitation",
+    "first_seen": "2025-07",
+    "last_seen": "2025-07",
+    "description": "Exploitation of on-premises SharePoint; espionage and ransomware activity reported.",
+    "source_id": "SRC-02",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  }
+]

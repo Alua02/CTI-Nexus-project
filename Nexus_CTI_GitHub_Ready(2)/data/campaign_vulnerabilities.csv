@@ -1,0 +1,5 @@
+link_id,campaign_id,cve_id,relationship,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+CV-01,C0058,CVE-2025-49704,associated_vulnerability,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CV-02,C0058,CVE-2025-49706,associated_vulnerability,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CV-03,C0058,CVE-2025-53770,associated_vulnerability,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+CV-04,C0058,CVE-2025-53771,associated_vulnerability,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."

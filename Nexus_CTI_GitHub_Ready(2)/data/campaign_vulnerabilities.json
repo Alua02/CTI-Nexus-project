@@ -1,0 +1,50 @@
+[
+  {
+    "link_id": "CV-01",
+    "campaign_id": "C0058",
+    "cve_id": "CVE-2025-49704",
+    "relationship": "associated_vulnerability",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "link_id": "CV-02",
+    "campaign_id": "C0058",
+    "cve_id": "CVE-2025-49706",
+    "relationship": "associated_vulnerability",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "link_id": "CV-03",
+    "campaign_id": "C0058",
+    "cve_id": "CVE-2025-53770",
+    "relationship": "associated_vulnerability",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  },
+  {
+    "link_id": "CV-04",
+    "campaign_id": "C0058",
+    "cve_id": "CVE-2025-53771",
+    "relationship": "associated_vulnerability",
+    "source_id": "SRC-03",
+    "confidence": "High",
+    "collection_date": "2026-12-10",
+    "handling_label": "PUBLIC_SOURCE",
+    "record_kind": "public_evidence",
+    "confidence_note": "Student-assigned confidence in source support, not an original publisher score."
+  }
+]

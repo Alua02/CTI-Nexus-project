@@ -1,0 +1,5 @@
+actor_id,name,description,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+G0016,APT29,Actor attributed to the Russian SVR by US and UK governments.,SRC-05,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+ACT-02,Storm-2603,Microsoft reports ransomware activity linked to SharePoint exploitation.,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+ACT-03,Linen Typhoon,Microsoft reports exploitation of internet-facing SharePoint.,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+ACT-04,Violet Typhoon,Microsoft reports exploitation of internet-facing SharePoint.,SRC-03,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."

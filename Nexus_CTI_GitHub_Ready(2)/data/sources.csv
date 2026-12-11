@@ -1,0 +1,12 @@
+source_id,publisher,title,source_url,publication_date,last_modified,collection_date,handling_label,source_date_note
+SRC-01,MITRE ATT&CK,SolarWinds Compromise,https://attack.mitre.org/campaigns/C0024/,2023-03-24,2026-07-31,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-02,MITRE ATT&CK,SharePoint ToolShell Exploitation,https://attack.mitre.org/campaigns/C0058/,2025-10-15,2026-07-31,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-03,Microsoft,SharePoint exploitation report,https://www.microsoft.com/en-us/security/blog/2025/07/22/disrupting-active-exploitation-of-on-premises-sharepoint-vulnerabilities/,2025-07-22,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-04,CISA,AA20-352A advisory announcement,https://content.govdelivery.com/accounts/USDHSCISA/bulletins/2b1b32d,2020-12-17,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-05,MITRE ATT&CK,APT29,https://attack.mitre.org/groups/G0016/,,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-06,MITRE ATT&CK,Official STIX 2.1 repository (download reference),https://github.com/mitre-attack/attack-stix-data,,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-07,Project team,Synthetic QA fixtures,,,,2026-12-10,SYNTHETIC_TEST,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-08,NVD,CVE-2025-49704,https://nvd.nist.gov/vuln/detail/CVE-2025-49704,,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-09,NVD,CVE-2025-49706,https://nvd.nist.gov/vuln/detail/CVE-2025-49706,2025-07-08,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-10,NVD,CVE-2025-53770,https://nvd.nist.gov/vuln/detail/CVE-2025-53770,,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."
+SRC-11,NVD,CVE-2025-53771,https://nvd.nist.gov/vuln/detail/CVE-2025-53771,2025-07-20,,2026-12-10,PUBLIC_SOURCE,"Blank means not verified; MITRE dates are entry creation dates, not event dates."

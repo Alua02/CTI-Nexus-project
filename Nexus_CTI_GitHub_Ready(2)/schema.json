@@ -1,0 +1,747 @@
+{
+  "sources": {
+    "primary_key": "source_id",
+    "fields": [
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "publisher",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "title",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_url",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "publication_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "last_modified",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_date_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "campaigns": {
+    "primary_key": "campaign_id",
+    "fields": [
+      {
+        "name": "campaign_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "name",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "first_seen",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "last_seen",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "actors": {
+    "primary_key": "actor_id",
+    "fields": [
+      {
+        "name": "actor_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "name",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "campaign_actors": {
+    "primary_key": "link_id",
+    "fields": [
+      {
+        "name": "link_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "campaign_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "campaigns"
+      },
+      {
+        "name": "actor_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "actors"
+      },
+      {
+        "name": "relationship",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "techniques": {
+    "primary_key": "technique_id",
+    "fields": [
+      {
+        "name": "technique_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "name",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "tactic",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "campaign_techniques": {
+    "primary_key": "link_id",
+    "fields": [
+      {
+        "name": "link_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "campaign_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "campaigns"
+      },
+      {
+        "name": "technique_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "techniques"
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "sector_exposure": {
+    "primary_key": "record_id",
+    "fields": [
+      {
+        "name": "record_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "campaign_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "campaigns"
+      },
+      {
+        "name": "sector",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "reports": {
+    "primary_key": "report_id",
+    "fields": [
+      {
+        "name": "report_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "campaign_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "campaigns"
+      },
+      {
+        "name": "title",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "summary",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "primary_key": "cve_id",
+    "fields": [
+      {
+        "name": "cve_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "product",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "cvss",
+        "type": "REAL",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "cvss_version",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "cvss_source",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "publication_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "kev",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "epss",
+        "type": "REAL",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "description_source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "enrichment_status",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "cvss_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "campaign_vulnerabilities": {
+    "primary_key": "link_id",
+    "fields": [
+      {
+        "name": "link_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "campaign_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "campaigns"
+      },
+      {
+        "name": "cve_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "vulnerabilities"
+      },
+      {
+        "name": "relationship",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  },
+  "indicators": {
+    "primary_key": "indicator_id",
+    "fields": [
+      {
+        "name": "indicator_id",
+        "type": "TEXT",
+        "key": "PK",
+        "references": null
+      },
+      {
+        "name": "indicator_type",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "indicator_value",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "campaign_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "campaigns"
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "key": "FK",
+        "references": "sources"
+      },
+      {
+        "name": "confidence",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "record_kind",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "status",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "collection_date",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "handling_label",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      },
+      {
+        "name": "confidence_note",
+        "type": "TEXT",
+        "key": "",
+        "references": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+technique_id,name,tactic,source_id,confidence,collection_date,handling_label,record_kind,confidence_note
+T1195.002,Compromise Software Supply Chain,Initial Access,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+T1553.002,Code Signing,Defense Evasion,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+T1087,Account Discovery,Discovery,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+T1105,Ingress Tool Transfer,Command and Control,SRC-01,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+T1190,Exploit Public-Facing Application,Initial Access,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+T1505.003,Web Shell,Persistence,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+T1005,Data from Local System,Collection,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
+T1041,Exfiltration Over C2 Channel,Exfiltration,SRC-02,High,2026-12-10,PUBLIC_SOURCE,public_evidence,"Student-assigned confidence in source support, not an original publisher score."
